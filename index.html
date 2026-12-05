@@ -1,105 +1,296 @@
-# Privacy Policy & Legal Disclaimer for Korea Sahayog
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Legal Disclaimer — Korea Sahayog</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --warn-bg: #fef2f2;
+      --warn-border: #fca5a5;
+      --warn-text: #991b1b;
+    }
 
-**Effective Date:** December 5, 2026  
-**App Name:** Korea Sahayog  
-**Package Name:** com.aistudio.koreasahayog.mqlwnv  
-**Developer Contact:** sunildc30@gmail.com  
+    * {
+      box-sizing: border-box;
+    }
 
----
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
 
-## 1. Overview
-Korea Sahayog (the App} is an offline-first informational and utility mobile application built to help Nepali and international workers in South Korea find Employment & Labor Centers (Nodongbu), shelters/NGO support centers, emergency hotlines, EPS labor/visa guides, and local deadline reminders.
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
 
-Your privacy is very important to us. **Korea Sahayog does NOT require user registration, login, or accounts, and the developer does NOT operate any backend server or collect, store, view, or sell your personal data on developer-owned servers.**
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
 
----
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
 
-## 2. Information Processed & Stored Locally on Your Device
-All personal entries you create inside the App remain strictly on your own device using Android's private local storage (Room SQLite database and SharedPreferences):
-- **Saved Favorites & Office Notes:** Starred labor centers and personal notes you type.
-- **Custom Shelters:** Any shelter or support center details you manually add or edit.
-- **Deadline Reminder Dates:** Optional Visa expiry, ARC expiry, job-leave, and application dates you enter for local alarm reminders.
-- **App Preferences & Calculators:** Selected display language and temporary inputs entered into the severance/wage calculators (processed purely in memory on your device).
-- **Manual Backup Export / Import (JSON):** If you choose to export or import a backup file, the App uses Android's Storage Access Framework (SAF) to write to or read from the exact file location you select. The developer never receives or accesses your backup files.
-- **Android Auto Backup:** Your device may include app preferences or local database data in your personal Google Drive Android backup if you have enabled Android Auto Backup in your phone's system settings (`allowBackup="true"`). You can disable this anytime in your Android device settings.
+    h1 {
+      margin: 0 0 12px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--text);
+    }
 
----
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px 16px;
+      font-size: 14px;
+      color: var(--muted);
+      background: #f1f5f9;
+      padding: 12px 14px;
+      border-radius: 10px;
+    }
 
-## 3. Third-Party Advertising (Google AdMob)
-Korea Sahayog is supported by **Google AdMob** (Google Mobile Ads SDK) to keep the app free. While the developer does not collect personal data, Google AdMob may automatically collect and process certain device and usage information to serve, measure, and protect advertisements against fraud, including:
-- **Advertising ID (AAID)** or similar device identifiers (subject to your Android privacy/ad settings)
-- **Approximate location** (inferred from IP address; precise GPS location is NOT requested or collected)
-- **Device & technical information** (device model, OS version, screen size, language, network type)
-- **Ad interaction, diagnostic, and performance telemetry**
+    .meta strong {
+      color: var(--text);
+    }
 
-Note: This App explicitly removes `ACCESS_ADSERVICES_ATTRIBUTION` and `ACCESS_ADSERVICES_TOPICS` permissions from its manifest to limit ad-tracking signals.
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--primary);
+      border-left: 4px solid var(--primary);
+      padding-left: 10px;
+    }
 
-To learn how Google uses information from apps that use its services, please review:
-- **Google Privacy Policy:** https://policies.google.com/privacy
-- **How Google uses information from sites or apps:** https://policies.google.com/technologies/partner-sites
-- **Manage Google Ad Personalization:** https://adssettings.google.com/
+    p {
+      margin: 0 0 12px;
+      color: #1e293b;
+    }
 
-You can opt out of personalized advertising or reset/delete your Advertising ID anytime via **Android Settings → Google → Ads** (or **Settings → Privacy → Ads**).
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
 
----
+    li {
+      margin-bottom: 8px;
+      color: #1e293b;
+    }
 
-## 4. App Permissions & Why They Are Used
-Korea Sahayog follows a strict least-privilege principle:
-- **`INTERNET`:** Used only to load Google AdMob advertisements and open external web links when you tap them (such as map search fallback or the Google Play Store).
-- **`POST_NOTIFICATIONS` (Optional, runtime consent):** Used only if you enable offline Visa, ARC, or EPS deadline alarm notifications on Android 13+.
-- **`RECEIVE_BOOT_COMPLETED`:** Used only to automatically reschedule your existing local deadline alarms after your device restarts.
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      color: #0f172a;
+    }
 
-**Permissions NOT Used:** Korea Sahayog does **NOT** access or collect your GPS/precise location, camera, microphone, contacts, call logs, SMS inbox, photos/media gallery, or broad device files.
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      word-break: break-word;
+    }
 
----
+    a:hover {
+      text-decoration: underline;
+    }
 
-## 5. External Actions & Third-Party Links
-When you tap specific action buttons inside the App, your device opens external system apps or third-party services at your direct request:
-- **Phone Dialer (`tel:`):** Opens your phone's dialer with the selected hotline, labor center, or shelter number pre-filled. The App never places calls automatically or reads your call history.
-- **Maps (`geo:` / Naver Map):** Opens your installed map app or `https://map.naver.com` to show the selected address.
-- **SMS Templates (`smsto:`):** Opens your default SMS app with a pre-filled text template for you to review and send manually. The App never reads or sends SMS messages automatically.
-- **Share & Play Store Links:** Opens Android's share sheet or Google Play Store (`https://play.google.com`).
+    .callout {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
 
-Any third-party app or website you open is governed by that third party's own privacy policy.
+    .callout strong {
+      color: var(--warn-text);
+    }
 
----
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+    }
 
-## 6. Data Retention, Control, and Deletion
-Because your notes, favorites, custom shelters, and reminder dates are stored locally on your device:
-- You can edit or delete custom shelters, clear office notes, clear reminder dates, or tap **Restore Default Data** directly inside the App.
-- You can permanently delete all local App data at any time via **Android Settings → Apps → Korea Sahayog → Storage → Clear Data**, or by uninstalling the App.
-- Any data collected by Google AdMob is governed by Google's data retention and deletion policies.
+    @media (max-width: 600px) {
+      .container {
+        padding: 22px 18px;
+      }
+      h1 {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">OFFICIAL APP POLICY</span>
+      <h1>Privacy Policy &amp; Legal Disclaimer</h1>
+      <div class="meta">
+        <div><strong>App Name:</strong> Korea Sahayog</div>
+        <div><strong>Effective Date:</strong> December 5, 2026</div>
+        <div><strong>Package ID:</strong> <code>com.aistudio.koreasahayog.mqlwnv</code></div>
+        <div><strong>Contact:</strong> <a href="mailto:sunildc30@gmail.com">sunildc30@gmail.com</a></div>
+      </div>
+    </header>
 
----
+    <h2>1. Overview</h2>
+    <p>
+      Korea Sahayog ("we", "our", or "the App") is an offline-first informational and utility mobile application
+      built to help Nepali and international workers in South Korea find Employment &amp; Labor Centers (Nodongbu),
+      shelters and NGO support centers, emergency hotlines, EPS labor/visa guides, and local deadline reminders.
+    </p>
+    <p>
+      <strong>No Account or Backend Server:</strong> Korea Sahayog does <strong>not</strong> require login,
+      registration, or accounts, and the developer does <strong>not</strong> operate any backend server or collect,
+      store, view, or sell your personal entries on developer-owned servers.
+    </p>
 
-## 7. Children's Privacy
-Korea Sahayog is an employment, labor-center, and visa-support utility intended for adult workers (18 years and older). It is **not** directed at children under 13 (or under the applicable age of digital consent in your jurisdiction, such as 14 in South Korea or 16 in the EEA). We do not knowingly collect personal information from children. If you believe a child has provided information through any third-party ad component or contacted us, please email `sunildc30@gmail.com` so we can assist immediately.
+    <h2>2. Information Stored Locally on Your Device</h2>
+    <p>All personal entries you create inside the App remain strictly on your own device using Android's private local storage (Room SQLite database and SharedPreferences):</p>
+    <ul>
+      <li><strong>Saved Favorites &amp; Office Notes:</strong> Starred labor centers and personal notes you type.</li>
+      <li><strong>Custom Shelters:</strong> Shelter or support center details you manually add or edit.</li>
+      <li><strong>Deadline Reminder Dates:</strong> Optional Visa expiry, ARC expiry, job-leave, and application dates entered for local alarm notifications.</li>
+      <li><strong>App Preferences &amp; Calculators:</strong> Selected language and temporary calculator inputs (processed purely in memory on your device).</li>
+      <li><strong>Manual Backup Export / Import (JSON):</strong> Uses Android's Storage Access Framework (SAF) to save or restore a JSON file only in the location you choose. The developer never accesses or uploads these files.</li>
+      <li><strong>Android Auto Backup:</strong> If enabled in your phone's system settings (<code>allowBackup="true"</code>), Android may back up local app data to your personal Google Drive backup. You can disable this anytime in your device settings.</li>
+    </ul>
 
----
+    <h2>3. Third-Party Advertising (Google AdMob)</h2>
+    <p>
+      Korea Sahayog uses <strong>Google AdMob</strong> (Google Mobile Ads SDK) to keep the App free. While the
+      developer does not collect personal data, Google AdMob may automatically collect and process certain device and
+      usage signals to serve, measure, and protect ads against fraud, including:
+    </p>
+    <ul>
+      <li><strong>Advertising ID (AAID)</strong> or similar device identifiers (subject to your Android privacy settings)</li>
+      <li><strong>Approximate location</strong> inferred from IP address (precise GPS location is <strong>not</strong> collected)</li>
+      <li><strong>Device &amp; technical details</strong> (device model, OS version, screen size, language, network type)</li>
+      <li><strong>Ad interaction, diagnostic, and performance telemetry</strong></li>
+    </ul>
+    <p>
+      This App explicitly removes <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and <code>ACCESS_ADSERVICES_TOPICS</code>
+      permissions from its manifest to minimize ad-tracking signals.
+    </p>
+    <p>Learn how Google processes data and manage your ad preferences:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Sites or Apps</a></li>
+      <li><a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Personalization Settings</a></li>
+    </ul>
+    <p>You can reset or opt out of personalized ads anytime via <strong>Android Settings → Google → Ads</strong> (or <strong>Privacy → Ads</strong>).</p>
 
-## 8. Important Legal Disclaimer & Government Non-Affiliation
-- **Not a Government App:** Korea Sahayog is an **independent, unofficial community utility**. It is **NOT** affiliated with, endorsed by, authorized by, or representing the Ministry of Employment and Labor of the Republic of Korea (MOEL / 고용노동부), HRD Korea (EPS), the Korea Immigration Service (1345), the Embassy of Nepal, or any government body.
-- **No Legal, Immigration, or Financial Advice:** All Visa expiry reminders, ARC reminders, 30-day job-leave estimates, 90-day job-search estimates, severance/wage calculations, labor center directories, and shelter listings are provided strictly for **general informational purposes ("AS IS")**. Actual deadlines can be shorter or change depending on employer departure filings (`고용변동신고`), remaining visa validity, and Korean labor law updates.
-- **User Responsibility:** You are solely responsible for verifying all official dates, legal rights, and procedures directly with official government channels (**EPS ID `eps.go.kr`**, **HiKorea `hikorea.go.kr`**, **1350**, or **1345**) before making any employment, residency, or legal decision. The developer assumes **no liability** for any loss, missed deadline, visa issue, or dispute arising from reliance on estimates or directory data in the App.
-- **Third-Party & Community Shelters:** Listed shelters and user-added entries are informational; verify availability, fees, and safety directly with the center before visiting.
+    <h2>4. App Permissions &amp; Why They Are Used</h2>
+    <ul>
+      <li><code>INTERNET</code>: Used solely to load Google AdMob ads and open external web links when tapped by you (such as map search fallback or Google Play Store).</li>
+      <li><code>POST_NOTIFICATIONS</code> (Optional, runtime permission): Used only when you enable offline Visa, ARC, or EPS deadline alarm notifications on Android 13+.</li>
+      <li><code>RECEIVE_BOOT_COMPLETED</code>: Used only to reschedule your existing local deadline alarms after your device restarts.</li>
+    </ul>
+    <p>
+      <strong>Permissions NOT Used:</strong> Korea Sahayog does <strong>not</strong> access or collect GPS/precise location,
+      camera, microphone, contacts, call logs, SMS inbox, photos/media gallery, or broad device files.
+    </p>
 
----
+    <h2>5. External Actions &amp; Third-Party Links</h2>
+    <p>When you tap action buttons inside the App, your phone opens external system apps or third-party links at your direct request:</p>
+    <ul>
+      <li><strong>Phone Dialer (<code>tel:</code>):</strong> Pre-fills the selected phone number in your dialer; never places calls automatically or reads call logs.</li>
+      <li><strong>Maps (<code>geo:</code> / Naver Map):</strong> Opens your installed map app or <code>https://map.naver.com</code> to view an address.</li>
+      <li><strong>SMS Templates (<code>smsto:</code>):</strong> Opens your default SMS app with a draft message for you to review and send manually; never reads or sends SMS automatically.</li>
+      <li><strong>Share &amp; Play Store:</strong> Opens Android's share menu or Google Play Store (<code>https://play.google.com</code>).</li>
+    </ul>
 
-## 9. Regional Privacy Rights (GDPR, South Korea PIPA, CCPA/CPRA)
-Depending on your country or region (including the European Economic Area, the UK, South Korea under PIPA, or California), you may have rights regarding access, deletion, restriction, or opting out of personalized advertising:
-- Since the developer stores **no** personal data on external servers, you already have full control to view, export (JSON), or delete your local data directly on your device.
-- For personalized ad opt-out or data requests concerning Google AdMob, use your Android Ad Settings or Google's privacy tools listed in Section 3.
-- For any privacy questions or requests, contact us directly at `sunildc30@gmail.com`.
+    <h2>6. Data Retention, Control &amp; Deletion</h2>
+    <ul>
+      <li>You can edit or delete custom shelters, clear notes, clear reminder dates, or tap <strong>Restore Default Data</strong> inside the App.</li>
+      <li>You can permanently delete all local App data via <strong>Android Settings → Apps → Korea Sahayog → Storage → Clear Data</strong>, or by uninstalling the App.</li>
+      <li>Data processed by Google AdMob follows Google's data retention and deletion policies.</li>
+    </ul>
 
----
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Korea Sahayog is an employment and visa-support utility intended for adult workers (18+). It is <strong>not</strong>
+      directed at children under 13 (or the applicable age of digital consent in your jurisdiction, such as 14 in South
+      Korea or 16 in the EEA). We do not knowingly collect personal information from children. If you believe a child
+      has provided personal information, please contact <a href="mailto:sunildc30@gmail.com">sunildc30@gmail.com</a>.
+    </p>
 
-## 10. Security & Changes to This Policy
-We apply secure coding practices, input size validation for local backups, no cleartext backend API calls, and release code obfuscation/log stripping. No mobile platform or third-party ad network can guarantee 100% absolute security.
+    <h2>8. Important Legal Disclaimer &amp; Non-Government Status</h2>
+    <div class="callout">
+      <p>
+        <strong>Not a Government App:</strong> Korea Sahayog is an <strong>independent, unofficial informational utility</strong>.
+        It is <strong>NOT</strong> affiliated with, endorsed by, authorized by, or representing the Ministry of Employment
+        and Labor of the Republic of Korea (MOEL / 고용노동부), HRD Korea (EPS), Korea Immigration Service (1345), the
+        Embassy of Nepal, or any government agency.
+      </p>
+      <p style="margin-bottom: 0;">
+        <strong>Informational Estimates Only ("AS IS"):</strong> Visa/ARC reminders, 30-day job-leave estimates, 90-day
+        job-search estimates, severance/wage calculations, office directories, and shelter listings are guides only.
+        Actual deadlines depend on official filings (e.g., <code>고용변동신고</code>) and visa status. Always verify
+        officially via <strong>EPS ID (<code>eps.go.kr</code>)</strong>, <strong>HiKorea (<code>hikorea.go.kr</code>)</strong>,
+        <strong>1350</strong>, or <strong>1345</strong> before making any legal or employment decision. The developer assumes
+        no liability for any loss, missed deadline, or dispute.
+      </p>
+    </div>
 
-We may update this Privacy Policy from time to time (for example, if new features or SDKs are added). Any updates will be published at this URL with a revised **Effective Date**.
+    <h2>9. Regional Privacy Rights (GDPR, South Korea PIPA, CCPA/CPRA)</h2>
+    <p>
+      Depending on your jurisdiction (including EEA/UK, South Korea under PIPA, or California), you may have rights to
+      access, export, delete, or restrict personal data, or opt out of personalized ads. Because the developer stores
+      no user data on external servers, you can view, export (JSON), or delete all local data directly on your device,
+      manage Google ad personalization via Section 3, or contact <a href="mailto:sunildc30@gmail.com">sunildc30@gmail.com</a>.
+    </p>
 
----
+    <h2>10. Security &amp; Updates to This Policy</h2>
+    <p>
+      We use local Android app sandboxing, strict backup import validation, HTTPS links, and release code optimization.
+      While no platform or ad network can guarantee 100% security, we take reasonable measures to protect app integrity.
+      Updates to this policy will be posted on this page with an updated Effective Date.
+    </p>
 
-## 11. Contact Us
-If you have any questions, concerns, feedback, or legal/copyright/correction requests regarding **Korea Sahayog**, please contact:  
-**Email:** sunildc30@gmail.com
+    <h2>11. Contact Us</h2>
+    <p>
+      For questions, data removal inquiries, directory corrections, or legal notices regarding <strong>Korea Sahayog</strong>,
+      please email: <a href="mailto:sunildc30@gmail.com">sunildc30@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Korea Sahayog &middot; Independent Community Utility &middot; Contact: sunildc30@gmail.com
+    </footer>
+  </main>
+</body>
+</html>
